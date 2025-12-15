@@ -1,0 +1,15 @@
+<!-- user-list.component.html -->
+<table>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Status</th>
+</tr>
+<tr *ngFor="let user of users">
+<td>{{ user.firstName }} {{ user.lastName }}</td>
+<td>{{ user.email }}</td>
+<td>{{ user.role }}</td>
+<td>{{ user.isActive ? 'Active' : 'Inactive' }}</td>
+</tr>
+</table>
